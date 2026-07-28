@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>{{ post[1] }}</h1>
+
+<p>{{ post[2] }}</p>
+
+<p>Author: {{ post[3] }}</p>
+
+<hr>
+
+<h3>Add Comment</h3>
+
+<form method="post">
+
+<textarea
+name="comment"
+rows="4"
+cols="40">
+</textarea>
+
+<br><br>
+
+<button type="submit">
+Comment
+</button>
+
+</form>
+
+<hr>
+
+<h3>Comments</h3>
+
+{% for c in comments %}
+
+<p>
+<b>{{ c[1] }}</b> :
+{{ c[0] }}
+</p>
+
+{% endfor %}
+
+</body>
+</html>
